@@ -45,3 +45,21 @@ npm run dev
 ```
 
 Open `http://localhost:5173` in your browser.
+
+## Deployment
+
+When deployed statically (without a separate backend server), the frontend automatically falls back to an in-browser persistence engine (`localStorage`) so accounts, XP, streaks, hearts, daily quests, badges, leaderboard, and Sandbox games all work out of the box. To connect a hosted Express + PostgreSQL backend later, set `VITE_API_URL` in your hosting environment.
+
+### Deploy to Vercel
+
+1. Import `Regigeno/gamedev-academy` at [vercel.com/new](https://vercel.com/new).
+2. Vercel automatically reads `vercel.json` (`client/dist` output + SPA rewrites).
+3. Click **Deploy** — no extra configuration required.
+
+### Deploy to GitHub Pages
+
+1. In your GitHub repository, open **Settings -> Pages**.
+2. Under **Build and deployment -> Source**, select **GitHub Actions**.
+3. Push to `main` (or manually trigger the **Deploy to GitHub Pages** workflow in the **Actions** tab).
+4. Your site will be published at `https://regigeno.github.io/gamedev-academy/`.
+
