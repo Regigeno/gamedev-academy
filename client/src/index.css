@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-studio-bg text-slate-100 font-sans;
+  }
+}
+
+.duo-btn-green {
+  @apply bg-duo-green hover:brightness-110 active:translate-y-0.5 text-slate-950 font-extrabold rounded-2xl shadow-duo-green transition;
+}
+
+.duo-btn-blue {
+  @apply bg-duo-blue hover:brightness-110 active:translate-y-0.5 text-slate-950 font-extrabold rounded-2xl shadow-duo-blue transition;
+}
+
+.duo-btn-gold {
+  @apply bg-duo-gold hover:brightness-110 active:translate-y-0.5 text-slate-950 font-extrabold rounded-2xl shadow-duo-gold transition;
+}
+
+.duo-btn-card {
+  @apply bg-studio-card hover:bg-studio-hover active:translate-y-0.5 border-2 border-studio-border text-slate-100 font-bold rounded-2xl transition;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d151a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263b45;
+  border-radius: 9999px;
+}
